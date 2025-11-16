@@ -1,0 +1,61 @@
+========================================================= test session starts ==========================================================
+platform win32 -- Python 3.13.7, pytest-9.0.1, pluggy-1.6.0
+rootdir: C:\Users\daij12\Work\mcp
+plugins: anyio-4.11.0
+collected 4 items
+
+tests\test_math_server_v2_unit.py FFFF                                                                                            [100%]
+
+=============================================================== FAILURES ===============================================================
+___________________________________________________________ test_list_tools ____________________________________________________________
+async def functions are not natively supported.
+You need to install a suitable plugin for your async framework, for example:
+  - anyio
+  - pytest-asyncio
+  - pytest-tornasync
+  - pytest-trio
+  - pytest-twisted
+_________________________________________________ test_call_tool[add_numbers-args0-5] __________________________________________________
+async def functions are not natively supported.
+You need to install a suitable plugin for your async framework, for example:
+  - anyio
+  - pytest-asyncio
+  - pytest-tornasync
+  - pytest-trio
+  - pytest-twisted
+__________________________________________________ test_call_tool[multiply-args1-20] ___________________________________________________
+async def functions are not natively supported.
+You need to install a suitable plugin for your async framework, for example:
+  - anyio
+  - pytest-asyncio
+  - pytest-tornasync
+  - pytest-trio
+  - pytest-twisted
+________________________________________________________ test_call_tool_unknown ________________________________________________________
+async def functions are not natively supported.
+You need to install a suitable plugin for your async framework, for example:
+  - anyio
+  - pytest-asyncio
+  - pytest-tornasync
+  - pytest-trio
+  - pytest-twisted
+=========================================================== warnings summary ===========================================================
+tests\test_math_server_v2_unit.py:6
+  C:\Users\daij12\Work\mcp\tests\test_math_server_v2_unit.py:6: PytestUnknownMarkWarning: Unknown pytest.mark.asyncio - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    @pytest.mark.asyncio
+
+tests\test_math_server_v2_unit.py:12
+  C:\Users\daij12\Work\mcp\tests\test_math_server_v2_unit.py:12: PytestUnknownMarkWarning: Unknown pytest.mark.asyncio - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    @pytest.mark.asyncio
+
+tests\test_math_server_v2_unit.py:26
+  C:\Users\daij12\Work\mcp\tests\test_math_server_v2_unit.py:26: PytestUnknownMarkWarning: Unknown pytest.mark.asyncio - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    @pytest.mark.asyncio
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================================================= short test summary info ========================================================
+FAILED tests/test_math_server_v2_unit.py::test_list_tools - Failed: async def functions are not natively supported.
+FAILED tests/test_math_server_v2_unit.py::test_call_tool[add_numbers-args0-5] - Failed: async def functions are not natively supported.
+FAILED tests/test_math_server_v2_unit.py::test_call_tool[multiply-args1-20] - Failed: async def functions are not natively supported.
+FAILED tests/test_math_server_v2_unit.py::test_call_tool_unknown - Failed: async def functions are not natively supported.
+==================================================== 4 failed, 3 warnings in 1.98s =====================================================
